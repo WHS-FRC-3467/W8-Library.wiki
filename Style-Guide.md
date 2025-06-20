@@ -15,7 +15,6 @@ Branch names are important. They need to be short, readable, and describe what t
 
 ## Commits
 
-### Size
 [This answer from Stack Overflow](https://softwareengineering.stackexchange.com/a/207036) describes commit best practice than I ever could:
 
 1. Never deliberately make a commit that will leave the repository in a broken state, even if you intend to shortly make another that will fix it.
