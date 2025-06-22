@@ -1,21 +1,19 @@
-# W8-Library Style Guide
+# Git
 
-## Git
-
-### Accounts
+## Accounts
 
 **Please commit with your own git account!**  
 Yes, sometimes it's convenient to throw together commits on the driver station account and push, but that can cause problems when trying to find credit/blame. It is important that all commits are authored by the correct account.
 
-### Pull Requests
+## Pull Requests
 
 Pull request names must start with either `Feature:` or `Fix:` and should summarize the changes. Do not make names too long; they should generally be no longer than 10 words. Feature PR names should usually be similar to the names of the branches. Fix names are more complex. Bugfix branches should be named after the problem that is being solved, but fix PRs should describe where the problem originated. For example, there could be a feature branch named `add-arm-sim`, which got merged to `dev` from a pull request named `Feature: Add Arm Sim`. Later, people notice that the elevator sim isn't working properly, so they make a branch `fix-elevator-sim`. When the elevator sim is working properly again, they will make a pull request named `Fix: Elevator Sim Regression from Arm Sim Addition`. Even if a change is not a *bug*fix (i.e. removing an unnecessary file), it should still be labeled as a fix.
 
-### Branches
+## Branches
 
 Branch names are important. They need to be short, readable, and describe what the point of the branch is. Branch names should not exceed 5 words, and should all follow kebab-case. This means that there should be no capital letters, and words should be separated by hyphens.
 
-### Commits
+## Commits
 
 [This answer from Stack Overflow](https://softwareengineering.stackexchange.com/a/207036) describes commit best practice than I ever could:
 
@@ -28,30 +26,30 @@ So, to sum up: always aim to make the smallest commit you can that is both neces
 
 Following this makes commit names extremely simple, as each commit is naturally a small, easily summarizable change.
 
-## Code
+# Code
 
 We exclusively use Visual Studio Code (or derivatives) and the `Language Support for Java(TM) by Red Hat` extension for our language server. Do not use other IDEs or language servers.
 
-### Indentation and Line length
+## Indentation and Line length
 
 **Ensure automatic styling is enabled in the settings for the Java LS**
 It should be enabled by default as long as VS Code is utilizing `.vscode/settings.json` from the project root.
 
 We use 4-space indents (**DO NOT USE TAB CHARACTERS**), and maximum 100 character lines.
 
-### Package names
+## Package names
 
 Package names should be entirely lowercase. Keep them short (<20 characters), and don't be afraid to abbreviate. Do not separate words.
 
-### Class names
+## Class names
 
 Class names should follow UpperCamelCase. They can be longer, but as a general rule of thumb, they shouldn't be a mouthful to say out loud. Never abbreviate a class name.
 
-### Methods/Functions
+## Methods/Functions
 
 All methods/functions should follow camelCase casing. Do not abbreviate method/function names.
 
-### Variables
+## Variables
 
 Do **not** use Hungarian Notation. This means do not prefix variables with information about their scope (member, argument, etc.) or about their type (double, char, etc.). This information should be obvious anyways. If the type or scope changes but you forget to update the name, the compiler won't catch the mismatch, which can lead to confusion or bugs.
 
