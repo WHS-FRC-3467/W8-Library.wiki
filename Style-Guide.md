@@ -5,13 +5,17 @@
 **Please commit with your own git account!**  
 Yes, sometimes it's convenient to throw together commits on the driver station account and push, but that can cause problems when trying to find credit/blame. It is important that all commits are authored by the correct account.
 
-## Pull Requests
+## Issues
 
-Pull request names must start with either `Feature:` or `Fix:` and should summarize the changes. Do not make names too long; they should generally be no longer than 10 words. Feature PR names should usually be similar to the names of the branches. Fix names are more complex. Bugfix branches should be named after the problem that is being solved, but fix PRs should describe where the problem originated. For example, there could be a feature branch named `add-arm-sim`, which got merged to `dev` from a pull request named `Feature: Add Arm Sim`. Later, people notice that the elevator sim isn't working properly, so they make a branch `fix-elevator-sim`. When the elevator sim is working properly again, they will make a pull request named `Fix: Elevator Sim Regression from Arm Sim Addition`. Even if a change is not a *bug*fix (i.e. removing an unnecessary file), it should still be labeled as a fix.
+Issue names must start with either `Feature:` or `Fix:` and should summarize the requested changes. Do not make names too long; they should generally be no longer than 10 words.
 
 ## Branches
 
-Branch names are important. They need to be short, readable, and describe what the point of the branch is. Branch names should not exceed 5 words, and should all follow kebab-case. This means that there should be no capital letters, and words should be separated by hyphens.
+Branch names should match the automatically generated branches from issues. This form is "[issue id]-[issue name]," so for example, the branch name for "Feature: Add structure of camera configs #49" would be "49-feature-add-structure-of-camera-configs."
+
+## Pull Requests
+
+Pull request names should be identical to the name of the issue they are attempting to resolve.
 
 ## Commits
 
