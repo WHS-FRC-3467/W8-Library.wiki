@@ -1,4 +1,4 @@
-### Vision
+# Vision
 
 ## Pose Estimation
 
@@ -31,6 +31,6 @@
 
 ## Machine Learning Object Detection
 
-# TargetObservation
-> * ObjectID
-> * ObjectConf
+### TargetObservation
+* ObjectID
+* ObjectConf
