@@ -1,7 +1,13 @@
 ### Vision
 
+## Pose Estimation
+
+## Tag Filtering
+
+## Visualizing Camera Feedback in AdvantageScope
 
 ***
+
 ## Installing PhotonVision
 1. From the latest release, download the appropriate image for the hardware being used (Orange Pi 5). It will be labeled **photonvision-vXXXX.XX.XX-orangepi5.img.xz**
 
@@ -15,8 +21,16 @@
 
 ## Calibrating Cameras
 
+## Configuring Apriltag Pipeline
 
-## 
-Configuring Apriltag Pipeline
+## Exporting Camera and Coprocessor Configs
 
-## Exporting Camera and Coprocessor Configs## 
+## Adjusting Lighting Settings
+
+***
+
+## Machine Learning Object Detection
+
+# TargetObservation
+> * ObjectID
+> * ObjectConf
