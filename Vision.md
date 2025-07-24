@@ -13,13 +13,10 @@
 
 5. XXX
 
-***
 ## Calibrating Cameras
 
 
-***
 ## 
 Configuring Apriltag Pipeline
 
-***
 ## Exporting Camera and Coprocessor Configs## 
