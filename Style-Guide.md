@@ -47,7 +47,7 @@ Package names should be entirely lowercase. Keep them short (<20 characters), an
 
 ## Class names
 
-Class names should follow UpperCamelCase. They can be longer, but as a general rule of thumb, they shouldn't be a mouthful to say out loud. Never abbreviate a class name.
+Class names should follow PascalCase. They can be longer, but as a general rule of thumb, they shouldn't be a mouthful to say out loud. Never abbreviate a class name.
 
 ## Methods/Functions
 
