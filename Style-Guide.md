@@ -7,11 +7,11 @@ Yes, sometimes it's convenient to throw together commits on the driver station a
 
 ## Issues
 
-Issue names must start with either `Feature:` or `Fix:` and should summarize the requested changes. Do not make names too long; they should generally be no longer than 10 words.
+Issue names should summarize the requested changes. Do not make names too long; they should generally be no longer than 10 words.
 
 ## Branches
 
-Branch names should match the automatically generated branches from issues. This form is "[issue id]-[issue name]," so for example, the branch name for "Feature: Add structure of camera configs #49" would be "49-feature-add-structure-of-camera-configs."
+Branch names should match the automatically generated branches from issues. This form is "[issue id]-[issue name]," so for example, the branch name for "Add structure of camera configs #49" would be "49-add-structure-of-camera-configs."
 
 ## Pull Requests
 
