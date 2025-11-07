@@ -7,7 +7,7 @@ Yes, sometimes it's convenient to throw together commits on the driver station a
 
 ## Issues
 
-Issue names should summarize the requested changes. Do not make names too long; they should generally be no longer than 10 words.
+Issue names should summarize the requested changes. Do not make names too long; they should generally be no longer than 10 words. Use issue types to indicate whether or not they are a new requested feature (Feature), triaging a bug (Bug), or a change that does not heavily impact the robot at runtime, such as a refactor (Task).
 
 ## Branches
 
